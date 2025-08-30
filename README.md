@@ -1,4 +1,4 @@
-  # Datanwarehouse and analytics project
+  # Data Warehouse and Analytics Project
 
   welcome to the **Data Warehouse and Analyticsb project** repository!🚀
   this project demonstrates a comphrehensive data warehousing and analytics solution ,from building a datawarehouse to generating actionable insights.Designed as a portpolio project and highlights industry best practice in data engineering and analytics
